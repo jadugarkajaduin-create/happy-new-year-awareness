@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy New Year 2026</title>
+
+  <!-- Social preview -->
+  <meta property="og:title" content="Happy New Year 2026 🎆">
+  <meta property="og:description" content="Cyber Awareness Message | JK-AK Cyber Squad">
+
+  <style>
+    body {
+      background: black;
+      color: #0f0;
+      font-family: monospace;
+      text-align: center;
+      padding-top: 30px;
+    }
+
+    /* Big colorful New Year text */
+    .newyear {
+      font-size: 38px;
+      font-weight: bold;
+      background: linear-gradient(90deg, red, yellow, cyan, lime);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #0f0; }
+      to { text-shadow: 0 0 25px #0ff; }
+    }
+
+    /* Hacker animation */
+    .hacker {
+      font-size: 20px;
+      color: #00ffaa;
+      animation: blink 1.2s infinite;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0.3; }
+    }
+
+    #text {
+      margin-top: 30px;
+      font-size: 18px;
+    }
+
+    .credit {
+      margin-top: 50px;
+      font-size: 14px;
+      color: #0aa;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- TOP BIG HEADING -->
+  <div class="newyear">
+    🎆 HAPPY NEW YEAR 2026 🎆
+  </div>
+
+  <div class="hacker">
+    👨‍💻 Initializing Cyber Awareness Protocol... 🔐💻
+  </div>
+
+  <!-- Dynamic awareness text -->
+  <div id="text">
+    Loading secure message...
+  </div>
+
+  <script>
+    let steps = [
+      "⚠️ STOP ✋<br><br>Agar ye fake site hoti,<br>tum abhi phas chuke hote 😨",
+      "🎯 Cyber Awareness Alert<br><br>Scammers festivals ka fayda uthate hain",
+      "❌ Fake rewards<br>❌ Fake links<br>❌ Fake urgency",
+      "✔ Ye sirf awareness demo hai<br><br>Koi data collect nahi kiya gaya",
+      "👨‍💻 Think before you click<br>🔐 Stay Safe Online"
+    ];
+
+    let i = 0;
+    setInterval(() => {
+      if (i < steps.length) {
+        document.getElementById("text").innerHTML = steps[i];
+        i++;
+      }
+    }, 4000);
+  </script>
+
+  <!-- CREDIT -->
+  <div class="credit">
+    ⚡ Created by <b>JK-AK Cyber Squad</b> ⚡
+  </div>
+
+</body>
+  </html>
